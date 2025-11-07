@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+section {
+    background-image: url('../images/login-bg.jpg');
+}
+
+.aea-form {
+        background-image: url('../images/form-bg.jpg');
+
+}
+
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+        }
+
+        .attendance-present {
+            color: #10B981;
+        }
+
+        .attendance-absent {
+            color: #EF4444;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background-color: #E5E7EB;
+            border-radius: 3px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 3px;
+            background-color: #3B82F6;
+        }
